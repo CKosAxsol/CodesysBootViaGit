@@ -5,6 +5,7 @@ these two little helper script are used for copying and restoring boot project d
 ## how to use
 
 copy these two scripts into you project folder:
+``` C
 ./yourProject/
     └─ yourProject.project
     └─ yourBootFile.bootinfo
@@ -17,7 +18,7 @@ copy these two scripts into you project folder:
         └─ safe-boot.ps1
         └─ project/
         └─ .boot/
-    
+```    
 
 ## safe boot project files
 
