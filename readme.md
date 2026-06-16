@@ -1,4 +1,4 @@
-# safe/restoe boot project files
+# safe/restore boot project files
 
 these two little helper script are used for copying and restoring boot project data from codesys projects into the git-repo from codesys.
 
